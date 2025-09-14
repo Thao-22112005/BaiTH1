@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body{
+            font-size: 120%;
+            background-color: pink;
+        }
+        .box{
+            width: 1000px;
+            margin: auto;
+            background-color: pink;
+            padding: 8px 18px;
+        }
+        .box1,.box2,.box3{
+            background-color: white;
+            padding-left: 10px;
+            padding-top: 2px;
+            padding-bottom: 5px;
+        }
+        h2{
+            color: rgb(250, 134, 173);
+            font-style: italic;
+        }
+        .box2,.box3{
+            margin-top: 20px;
+        }
+        .image{
+            display: flex;
+            justify-content: space-between;
+            padding-left: 3px;
+            padding-right: 15px;
+        }
+        .image1,.image2,.image3{
+            overflow: hidden;
+            border-radius: 16px;
+        }
+        .image1 img,.image2 img,.image3 img{
+            transition: 0.8s;
+            object-fit: cover;
+            border-radius: 16px;
+        }
+        .image1:hover #anh1,.image2:hover #anh2,.image3:hover #anh3{
+            transform: scale(1.1);
+        }
+    </style>
+    <title>Trang web cá nhân</title>
+</head>
+<body>
+    <div class="box">
+        <div class="box1">
+            <h2>I. Thông tin cá nhân</h2>
+            <p><b>1. Họ và Tên: </b>Nguyễn Thị Huyền Trang</p>
+            <p><b>2. Trường: </b>THPT Quảng Oai</p>
+            <p><b>3. Lớp: </b>12A10</p>
+            <p><b>4. Ngày sinh: </b>19/11/2007</p>
+            <p><b>5. Địa chỉ: </b><span style="color: blueviolet;">Chu Minh-Ba Vì-Hà Nội</span></p>
+        </div>
+        <div class="box2">
+            <h2>II. Sở thích</h2>
+            <p> <b>1. Đi du lịch: </b>Mình rất thích đi du lịch để mình co thể ngắm nhìn trực tiếp những cảnh đẹp ở trên đời.</p>
+            <p>Dưới đây là 1 số nơi mình muốn đến tham quan.</p>
+            <ul>
+                <li>Ngọn núi Matterhorn-Thụy Sĩ</li>
+                <li>Vùng Jungfrau (Tiên cảnh trần gian)-Thụy Sĩ</li>
+                <li>Phượng hoàng cổ trấn-Trung Quốc</li>
+                <li>London-Vương quốc Anh</li>
+                <li>Đà Lạt-Việt Nam</li>
+            </ul>
+            <p> <b>2. Nghe postcard trên tiktok: </b>Dưới đây là video trên tiktok mình hay xem để thúc đẩy bản thân mình cố gắng hơn.</p>
+            <!-- lấy mã nhúng trên tiktok -->
+            <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@minhlayin98/video/7351646253450546440" data-video-id="7351646253450546440" style="max-width: 605px;min-width: 325px;" > <section> <a target="_blank" title="@minhlayin98" href="https://www.tiktok.com/@minhlayin98?refer=embed"></a> <a title="minhlayin" target="_blank" href="https://www.tiktok.com/tag/minhlayin?refer=embed"></a> <a title="leanontiktok" target="_blank" href="https://www.tiktok.com/tag/leanontiktok?refer=embed"></a> <a target="_blank" title="♬ nhạc nền - Xi Học Bài🤓 - NganC" href="https://www.tiktok.com/music/nhạc-nền-Xi-Học-Bài🤓-7348312255777327874?refer=embed"></a> </section> 
+            </blockquote> <script async src="https://www.tiktok.com/embed.js"></script>
+            <p> <b>3. Nghe nhạc: </b>Dưới đây là bài hát mình yêu thích.</p>
+            <video controls src="./favauriteMusic.mp4" width="500px"></video>
+            <p><b>Ngoài ra,</b> mình còn rất thích <b>ngắm hoàng hôn.</b> Dưới đây là 1 số hình ảnh mà mình sưu tập được.</p>
+            <div class="image">
+                <div class="image1">
+                    <img src="./img/anh-que-huong-22.jpg.webp" alt="" width="300px" height="200px" id="anh1">
+                </div>
+                <div class="image2">
+                    <img src="./img/anh-hoang-hon-1.jpeg" alt="" width="300px" id="anh2">
+                </div>
+                <div class="image3">
+                    <img src="./img/anh-hoang-hon2.jpeg" alt="" width="300px" id="anh3">
+                </div>
+            </div>
+        </div>
+        <div class="box3">
+            <h2>Contact me</h2>
+            <ul>
+                <li>Email: <a href="#">huyentrang@gmail.com</a></li>
+                <li>Facebook: <a href="https://www.facebook.com/share/19RGennQR8/" target="_blank">Huyền Trang</a></li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
